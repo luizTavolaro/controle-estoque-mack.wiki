@@ -1,2 +1,2 @@
 [tg1.pdf](https://github.com/luizTavolaro/controle-estoque-mack/files/12643104/tg1.pdf)
-![image](https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/d06b9c4e-55ed-4e99-8bef-4ef92c4c7b79)
+![image](https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/8da53230-3606-4d3c-8cab-e1868ed07a5a)
