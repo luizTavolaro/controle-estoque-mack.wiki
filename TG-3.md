@@ -1,1 +1,1 @@
-![image](https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/c817beea-cea8-43f6-a6cb-9075aa1c3813)
+<img width="614" alt="Captura de Tela 2023-09-19 às 1 30 03 PM" src="https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/9dd36baa-23d3-42fb-a4a7-61f98ce64cff">
