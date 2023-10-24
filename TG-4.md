@@ -1,1 +1,1 @@
-![WhatsApp Image 2023-10-23 at 14 01 00](https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/506a7f0b-0a63-4096-bb80-c50780acd6e5)
+![WhatsApp Image 2023-10-24 at 13 46 15](https://github.com/luizTavolaro/controle-estoque-mack/assets/120058711/c025fa1f-5212-4c6a-bad1-4da141fe0a9a)
